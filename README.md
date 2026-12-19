@@ -3,11 +3,10 @@
 单文件网站：`index.html`（内含 CSS + JS，GSAP 走 CDN）。改完推送到 `main`，Vercel 自动部署。
 
 - 原版链接（本仓库部署）：https://portfolio-yushanchas-projects.vercel.app
-- 玻璃版（另一个仓库 7i7i-portfolio）：https://portfolio-glass-yushanchas-projects.vercel.app
 
 ## 注意
 
-这是原版站。推送到 main 会直接更新线上原版链接，改之前先想清楚；拿不准的改动先在玻璃版仓库试。
+这是原版站。推送到 main 会直接更新线上原版链接，改之前先想清楚。
 
 ## 给 AI 编辑器（Antigravity / Codex 等）的约束
 
